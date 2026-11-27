@@ -4,10 +4,12 @@ Les packs de skills des formations d'[Addict AI Academy](https://academy.addicta
 
 | Pack | Formation | Ce qu'il fait |
 |---|---|---|
+| `second-brain` | Tronc commun, Obsidian | Installe automatiquement ton second cerveau : un coffre Obsidian rangé comme dans la formation (`INDEX.md`, `CLAUDE.md`, boîte `raw`, Git local), branché sur Claude Code et Codex |
 | `coffre-ia` | Tronc commun | Lire, ranger et relier les notes de ton coffre Obsidian ; tenir tes tâches dans `TASKS.md` ; présenter une décision en 1-3-1 |
 | `projet-solide` | Démarrer avec Claude Code | Préparer un projet (`CLAUDE.md` et réglages) ; vérifier sur le vrai parcours avant de dire « fini » ; écrire le test d'abord ; essai jetable ; doc à jour ; agents `explorer-depot` et `relire-diff` |
 | `ecrire-et-veiller` | Bien utiliser Claude | Rédiger dans la voix de ta marque ; textes d'interface ; brainstorming ; veille des nouveautés ; `DESIGN.md` ; choix d'un design system |
 | `assistants-ia` | ChatGPT et les autres assistants IA | Résumer une vidéo YouTube ; préparer une étude auprès des utilisateurs ; faire la synthèse de retours |
+| `design-web` | Développer ton activité avec Claude Code | Architecture de site, design system, principes Apple, rendu natif sur mobile, choix de librairies, revue d'interface, spec de handoff |
 
 ## Installer
 

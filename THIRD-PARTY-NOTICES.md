@@ -19,3 +19,9 @@ Ces skills dérivent de projets publiés sous licence libre. Chaque dossier gard
 | assistants-ia | `plan-etude` | du skill user-research du plugin design d'Anthropic (anthropics/knowledge-work-plugins), Apache License 2.0, voir LICENSE | Apache-2.0 |
 | assistants-ia | `synthese-recherche` | des skills product-management (synthèse) et research-synthesis (design) des plugins Cowork d'Anthropic (anthropics/knowledge-work-plugins), Apache License 2.0, voir LICENSE | Apache-2.0 |
 | assistants-ia | `youtube-content` | du skill youtube-content de NousResearch/hermes-agent (MIT, Copyright (c) 2025 Nous Research, voir LICENSE) | MIT |
+| design-web | `apple-design` | du skill apple-design d'Emil Kowalski (github.com/emilkowalski/skills, commit a81dbca07f2217b7103e510c0f13f8d5b017afc9), MIT License, Copyright (c) 2026 Emil Kowalski, voir LICENSE | MIT |
+| design-web | `design-md` | du skill design-md de Hermes Agent (NousResearch/hermes-agent, MIT, LICENSE conservée) | MIT |
+| design-web | `mobile-native` | du skill mobile-native d'Emil Kowalski (github.com/emilkowalski/skills, commit a81dbca07f2217b7103e510c0f13f8d5b017afc9), MIT License, Copyright (c) 2026 Emil Kowalski, voir LICENSE | MIT |
+| design-web | `pick-ui-library` | du skill pick-ui-library d'Emil Kowalski (github.com/emilkowalski/skills, commit a81dbca07f2217b7103e510c0f13f8d5b017afc9), MIT License, Copyright (c) 2026 Emil Kowalski, voir LICENSE | MIT |
+| design-web | `ui-ux-pro-max` | de nextlevelbuilder/ui-ux-pro-max-skill (MIT, voir LICENSE), base de données v2.2.1 | MIT |
+| design-web | `web-design-guidelines` | voir NOTICE | MIT |

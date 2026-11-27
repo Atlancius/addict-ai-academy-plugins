@@ -1,0 +1,8 @@
+second-brain (marketplace Addict AI Academy)
+
+Écrit par Jeff Martini.
+
+La licence des packs Addict AI Academy (fichier LICENSE à la racine du dépôt)
+s'applique à tout le plugin : moteur, installateur, skills, gabarits du coffre
+et recette. Aucun composant tiers n'est embarqué : le moteur n'a aucune
+dépendance (Node.js 18 ou plus, ou Bun).

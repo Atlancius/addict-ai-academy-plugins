@@ -1,0 +1,5 @@
+design-handoff (pack design-web, Addict AI Academy)
+
+Dérivé du skill design-handoff du plugin design d'Anthropic (github.com/anthropics/knowledge-work-plugins), Apache License 2.0 (dépôt publié par Anthropic), voir LICENSE.txt.
+
+Modifications : renvois vers CONNECTORS.md et placeholders de connecteurs remplacés par des services optionnels décrits, équivalences Claude Code et Codex, sections « To confirm » et validation sans valeur inventée ajoutées, conseils retirés, description et introduction en français.

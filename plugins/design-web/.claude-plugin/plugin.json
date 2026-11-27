@@ -1,0 +1,18 @@
+{
+  "name": "design-web",
+  "version": "1.0.0",
+  "description": "Huit skills de design web pour Claude Code et Codex : architecture de site, design system, principes Apple, rendu natif sur mobile, choix de librairies, revue d'interface et spec de handoff.",
+  "author": {
+    "name": "Jeff Martini"
+  },
+  "homepage": "https://github.com/Atlancius/addict-ai-academy-plugins",
+  "repository": "https://github.com/Atlancius/addict-ai-academy-plugins",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": [
+    "design-system",
+    "architecture-site",
+    "mobile",
+    "audit-interface",
+    "handoff"
+  ]
+}

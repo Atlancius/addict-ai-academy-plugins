@@ -6,6 +6,11 @@
   "description": "Packs de skills des formations d'Addict AI Academy.",
   "plugins": [
     {
+      "name": "second-brain",
+      "source": "./plugins/second-brain",
+      "description": "Installe automatiquement ton second cerveau : un coffre Obsidian rangé comme dans la formation, branché sur Claude Code et Codex."
+    },
+    {
       "name": "coffre-ia",
       "source": "./plugins/coffre-ia",
       "description": "Ton coffre de notes et tes tâches, rangés avec l'IA."
@@ -24,6 +29,11 @@
       "name": "assistants-ia",
       "source": "./plugins/assistants-ia",
       "description": "Préparer ses sources, planifier une étude, faire la synthèse."
+    },
+    {
+      "name": "design-web",
+      "source": "./plugins/design-web",
+      "description": "Architecture de site, design system, rendu mobile, revue d'interface et handoff."
     }
   ]
 }

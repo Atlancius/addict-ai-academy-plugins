@@ -1,0 +1,35 @@
+{
+  "name": "design-web",
+  "version": "1.0.0",
+  "description": "Huit skills de design web pour Claude Code et Codex : architecture de site, design system, principes Apple, rendu natif sur mobile, choix de librairies, revue d'interface et spec de handoff.",
+  "author": {
+    "name": "Jeff Martini",
+    "url": "https://github.com/Atlancius/addict-ai-academy-plugins"
+  },
+  "homepage": "https://github.com/Atlancius/addict-ai-academy-plugins",
+  "keywords": [
+    "design-system",
+    "architecture-site",
+    "mobile",
+    "audit-interface",
+    "handoff"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Design web",
+    "shortDescription": "Architecture de site, design system, rendu mobile, revue d'interface et handoff.",
+    "longDescription": "Huit skills de design web pour Claude Code et Codex : architecture de site, design system, principes Apple, rendu natif sur mobile, choix de librairies, revue d'interface et spec de handoff.",
+    "developerName": "Jeff Martini",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/Atlancius/addict-ai-academy-plugins",
+    "defaultPrompt": [
+      "Avec ma charte, prépare l'architecture complète de mon site vitrine.",
+      "Revois l'interface de ce dossier avec les règles de Vercel.",
+      "Retire ce qui trahit le site web sur téléphone."
+    ]
+  }
+}

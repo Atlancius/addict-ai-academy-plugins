@@ -1,0 +1,35 @@
+{
+  "name": "second-brain",
+  "version": "1.0.0",
+  "description": "Pose en un questionnaire un coffre Obsidian versionné (INDEX.md, CLAUDE.md, 01-projets, 02-connaissances, 03-references, 90-temporaire, 99-archives, boîte d'arrivée raw) qui devient la source de vérité de Claude Code et Codex : ingestion sûre avec plan validé avant écriture, journal signé, Git local qui bloque les secrets, recherche sans dépendance, rituels et fiches projet, et reprise d'un coffre déjà commencé sans rien écraser.",
+  "author": {
+    "name": "Jeff Martini",
+    "url": "https://github.com/Atlancius/addict-ai-academy-plugins"
+  },
+  "homepage": "https://github.com/Atlancius/addict-ai-academy-plugins",
+  "keywords": [
+    "second-cerveau",
+    "obsidian",
+    "coffre",
+    "notes",
+    "codex"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Second cerveau",
+    "shortDescription": "Installe automatiquement ton second cerveau : un coffre Obsidian rangé comme dans la formation, branché sur Claude Code et Codex.",
+    "longDescription": "Pose en un questionnaire un coffre Obsidian versionné (INDEX.md, CLAUDE.md, 01-projets, 02-connaissances, 03-references, 90-temporaire, 99-archives, boîte d'arrivée raw) qui devient la source de vérité de Claude Code et Codex : ingestion sûre avec plan validé avant écriture, journal signé, Git local qui bloque les secrets, recherche sans dépendance, rituels et fiches projet, et reprise d'un coffre déjà commencé sans rien écraser.",
+    "developerName": "Jeff Martini",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/Atlancius/addict-ai-academy-plugins",
+    "defaultPrompt": [
+      "Installe mon second cerveau.",
+      "Installe le cerveau dans mon coffre Obsidian de la formation, sans rien déplacer.",
+      "Répare mon cerveau."
+    ]
+  }
+}

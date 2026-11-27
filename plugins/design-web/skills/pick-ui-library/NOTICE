@@ -1,0 +1,5 @@
+pick-ui-library (pack design-web, Addict AI Academy)
+
+Dérivé du skill pick-ui-library d'Emil Kowalski (github.com/emilkowalski/skills, commit a81dbca07f2217b7103e510c0f13f8d5b017afc9), MIT License, Copyright (c) 2026 Emil Kowalski, voir LICENSE.
+
+Modifications : bloc « Initial Response » retiré, description et introduction en français, note de priorité de la stack du projet ajoutée (shadcn/ui), agents/openai.yaml ajouté pour Codex.

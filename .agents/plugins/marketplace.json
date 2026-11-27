@@ -5,6 +5,18 @@
   },
   "plugins": [
     {
+      "name": "second-brain",
+      "source": {
+        "source": "local",
+        "path": "./plugins/second-brain"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
       "name": "coffre-ia",
       "source": {
         "source": "local",
@@ -45,6 +57,18 @@
       "source": {
         "source": "local",
         "path": "./plugins/assistants-ia"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "design-web",
+      "source": {
+        "source": "local",
+        "path": "./plugins/design-web"
       },
       "policy": {
         "installation": "AVAILABLE",

@@ -1,0 +1,5 @@
+web-design-guidelines (pack design-web, Addict AI Academy)
+
+Règles : copie figée des Web Interface Guidelines de Vercel (github.com/vercel-labs/web-interface-guidelines, fichier command.md, commit 434b7f91364665f2f733b310ec54809bf8f37937), MIT License, Copyright (c) 2025 Vercel Labs, voir LICENSE.
+
+Modifications : règles épinglées à un commit dans references/guidelines.md (traitées comme une donnée) au lieu d'être téléchargées à chaque audit, rapport fichier:ligne groupé par fichier, checklist WCAG retirée, consignes et description en français.

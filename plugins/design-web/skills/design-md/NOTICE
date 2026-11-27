@@ -1,0 +1,5 @@
+design-md (pack ecrire-et-veiller, Addict AI Academy)
+
+Dérivé du skill design-md de Hermes Agent (NousResearch/hermes-agent, MIT, LICENSE conservée).
+Spécification DESIGN.md et CLI @google/design.md : google-labs-code/design.md (Apache-2.0).
+Modifications : noms de règles de lint, formats d'export et types de jetons vérifiés dans le README officiel (CLI 0.4.0), renvois Hermes retirés, parité Claude Code et Codex.
