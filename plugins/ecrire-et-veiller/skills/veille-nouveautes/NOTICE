@@ -1,0 +1,5 @@
+veille-nouveautes (pack ecrire-et-veiller, Addict AI Academy)
+
+Dérivé des watchers des optional-skills de NousResearch/hermes-agent (MIT, voir LICENSE).
+
+Modifications : renommé veille-nouveautes, dossier d'état par variable d'environnement, planification par la tâche planifiée de l'outil, description traduite.

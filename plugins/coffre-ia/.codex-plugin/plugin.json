@@ -1,0 +1,34 @@
+{
+  "name": "coffre-ia",
+  "version": "1.0.0",
+  "description": "Pack du tronc commun d'Addict AI Academy : lire, ranger et relier les notes de ton coffre Obsidian, tenir tes tâches dans TASKS.md, présenter une décision en 1-3-1.",
+  "author": {
+    "name": "Jeff Martini",
+    "url": "https://github.com/Atlancius/addict-ai-academy-plugins"
+  },
+  "homepage": "https://github.com/Atlancius/addict-ai-academy-plugins",
+  "keywords": [
+    "obsidian",
+    "notes",
+    "taches",
+    "second-cerveau"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Coffre IA",
+    "shortDescription": "Ton coffre de notes et tes tâches, rangés avec l'IA.",
+    "longDescription": "Pack du tronc commun d'Addict AI Academy : lire, ranger et relier les notes de ton coffre Obsidian, tenir tes tâches dans TASKS.md, présenter une décision en 1-3-1.",
+    "developerName": "Jeff Martini",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/Atlancius/addict-ai-academy-plugins",
+    "defaultPrompt": [
+      "Range les notes de mon coffre.",
+      "Quelles sont mes tâches en cours ?",
+      "Fais-moi un 1-3-1 pour ce choix."
+    ]
+  }
+}

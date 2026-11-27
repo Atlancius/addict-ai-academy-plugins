@@ -1,0 +1,5 @@
+obsidian-vault (pack coffre-ia, Addict AI Academy)
+
+Dérivé du skill obsidian de NousResearch/hermes-agent (MIT, Copyright (c) 2025 Nous Research, voir LICENSE).
+
+Modifications : renommé obsidian-vault, outils Hermes remplacés par ceux de Claude Code et Codex, chemin du coffre résolu, suppression vers la corbeille seulement.

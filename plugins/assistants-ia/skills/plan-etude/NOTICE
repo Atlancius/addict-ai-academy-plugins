@@ -1,0 +1,5 @@
+plan-etude (pack assistants-ia, Addict AI Academy)
+
+Dérivé du skill user-research du plugin design d'Anthropic (anthropics/knowledge-work-plugins), Apache License 2.0, voir LICENSE.
+
+Modifications : description traduite, renvoi vers synthese-recherche, renommé plan-etude.

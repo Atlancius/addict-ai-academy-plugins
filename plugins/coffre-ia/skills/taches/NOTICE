@@ -1,0 +1,7 @@
+taches (pack coffre-ia, Addict AI Academy)
+
+Dérivé du skill task-management du plugin productivity d'Anthropic
+(anthropics/knowledge-work-plugins), Apache License 2.0, voir LICENSE.
+
+Modifications : traduit en français, rubriques renommées (En cours, En attente,
+Un jour, Fait), renommé taches. dashboard.html repris sans modification.

@@ -1,0 +1,56 @@
+{
+  "name": "addict-ai-academy",
+  "interface": {
+    "displayName": "Addict AI Academy"
+  },
+  "plugins": [
+    {
+      "name": "coffre-ia",
+      "source": {
+        "source": "local",
+        "path": "./plugins/coffre-ia"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "projet-solide",
+      "source": {
+        "source": "local",
+        "path": "./plugins/projet-solide"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "ecrire-et-veiller",
+      "source": {
+        "source": "local",
+        "path": "./plugins/ecrire-et-veiller"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "assistants-ia",
+      "source": {
+        "source": "local",
+        "path": "./plugins/assistants-ia"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

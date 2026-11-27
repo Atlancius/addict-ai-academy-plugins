@@ -1,0 +1,35 @@
+{
+  "name": "ecrire-et-veiller",
+  "version": "1.0.0",
+  "description": "Pack de la formation « Bien utiliser Claude » : rédiger dans la voix de ta marque, écrire les textes d'une interface, brainstormer, surveiller des nouveautés dans une tâche planifiée, écrire un DESIGN.md et choisir un design system.",
+  "author": {
+    "name": "Jeff Martini",
+    "url": "https://github.com/Atlancius/addict-ai-academy-plugins"
+  },
+  "homepage": "https://github.com/Atlancius/addict-ai-academy-plugins",
+  "keywords": [
+    "redaction",
+    "ux-copy",
+    "brainstorming",
+    "veille",
+    "design"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Écrire et veiller",
+    "shortDescription": "Écrire, réfléchir, veiller et designer avec Claude.",
+    "longDescription": "Pack de la formation « Bien utiliser Claude » : rédiger dans la voix de ta marque, écrire les textes d'une interface, brainstormer, surveiller des nouveautés dans une tâche planifiée, écrire un DESIGN.md et choisir un design system.",
+    "developerName": "Jeff Martini",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/Atlancius/addict-ai-academy-plugins",
+    "defaultPrompt": [
+      "Écris un post LinkedIn dans la voix de ma marque.",
+      "Brainstorme avec moi sur cette idée.",
+      "Surveille ce flux RSS."
+    ]
+  }
+}

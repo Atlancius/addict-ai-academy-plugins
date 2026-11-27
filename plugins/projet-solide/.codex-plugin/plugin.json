@@ -1,0 +1,35 @@
+{
+  "name": "projet-solide",
+  "version": "1.0.0",
+  "description": "Pack de la formation « Démarrer avec Claude Code » : préparer un projet (CLAUDE.md et réglages), vérifier sur le vrai parcours avant de dire fini, écrire le test d'abord, faire un essai jetable, lire la doc à jour, et deux agents (explorer un dépôt, relire un diff).",
+  "author": {
+    "name": "Jeff Martini",
+    "url": "https://github.com/Atlancius/addict-ai-academy-plugins"
+  },
+  "homepage": "https://github.com/Atlancius/addict-ai-academy-plugins",
+  "keywords": [
+    "claude-code",
+    "claude-md",
+    "tests",
+    "verification",
+    "documentation"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Projet solide",
+    "shortDescription": "Préparer un projet, vérifier avant de dire fini, tester d'abord.",
+    "longDescription": "Pack de la formation « Démarrer avec Claude Code » : préparer un projet (CLAUDE.md et réglages), vérifier sur le vrai parcours avant de dire fini, écrire le test d'abord, faire un essai jetable, lire la doc à jour, et deux agents (explorer un dépôt, relire un diff).",
+    "developerName": "Jeff Martini",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/Atlancius/addict-ai-academy-plugins",
+    "defaultPrompt": [
+      "Prépare ce projet pour Claude Code.",
+      "Vérifie que ça marche vraiment.",
+      "Trouve la doc à jour de cette librairie."
+    ]
+  }
+}

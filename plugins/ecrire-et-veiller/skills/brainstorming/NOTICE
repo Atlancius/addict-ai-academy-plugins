@@ -1,0 +1,9 @@
+brainstorming (pack ecrire-et-veiller, Addict AI Academy)
+
+Dérivé du skill brainstorm du plugin product-management d'Anthropic
+(anthropics/knowledge-work-plugins), Apache License 2.0, voir LICENSE.
+Les sections « Research-first », le catalogue de techniques et la synthèse viennent
+du skill idea-brainstorm de Jeff Martini (MIT) ; sa base dérive du module TEA de
+BMAD-METHOD (MIT, Copyright (c) 2025 BMad Code, LLC).
+
+Modifications : description traduite, renommé brainstorming.

@@ -1,0 +1,35 @@
+{
+  "name": "assistants-ia",
+  "version": "1.0.0",
+  "description": "Pack de la formation « ChatGPT et les autres assistants IA », pour Codex (dans l'application ChatGPT) et Claude Code : transcrire et résumer une vidéo YouTube, préparer une étude auprès des utilisateurs, faire la synthèse de retours et d'entretiens.",
+  "author": {
+    "name": "Jeff Martini",
+    "url": "https://github.com/Atlancius/addict-ai-academy-plugins"
+  },
+  "homepage": "https://github.com/Atlancius/addict-ai-academy-plugins",
+  "keywords": [
+    "chatgpt",
+    "codex",
+    "recherche",
+    "synthese",
+    "youtube"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Assistants IA",
+    "shortDescription": "Préparer ses sources, planifier une étude, faire la synthèse.",
+    "longDescription": "Pack de la formation « ChatGPT et les autres assistants IA », pour Codex (dans l'application ChatGPT) et Claude Code : transcrire et résumer une vidéo YouTube, préparer une étude auprès des utilisateurs, faire la synthèse de retours et d'entretiens.",
+    "developerName": "Jeff Martini",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/Atlancius/addict-ai-academy-plugins",
+    "defaultPrompt": [
+      "Résume cette vidéo YouTube.",
+      "Prépare un guide d'entretien.",
+      "Fais la synthèse de ces retours clients."
+    ]
+  }
+}

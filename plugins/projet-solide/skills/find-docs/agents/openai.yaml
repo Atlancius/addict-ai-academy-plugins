@@ -1,0 +1,7 @@
+interface:
+  display_name: "Find docs"
+  short_description: "Current official docs and API references via Context7"
+  default_prompt: "Utilise $find-docs pour récupérer la doc officielle à jour avant de coder."
+
+policy:
+  allow_implicit_invocation: true

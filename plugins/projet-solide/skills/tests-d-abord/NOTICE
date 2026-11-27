@@ -1,0 +1,6 @@
+tests-d-abord (pack projet-solide, Addict AI Academy)
+
+Dérivé du skill test-driven-development de NousResearch/hermes-agent (MIT,
+Copyright (c) 2025 Nous Research, voir LICENSE), lui-même tiré d'obra/superpowers (MIT).
+
+Modifications : traduit en français, raccourci, renvois internes retirés, renommé tests-d-abord.

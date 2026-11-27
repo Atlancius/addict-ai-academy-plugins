@@ -1,0 +1,5 @@
+ux-copy (pack ecrire-et-veiller, Addict AI Academy)
+
+Dérivé du skill ux-copy du plugin design d'Anthropic (anthropics/knowledge-work-plugins), Apache License 2.0, voir LICENSE.
+
+Modifications : description traduite, renvoi à une charte interne remplacé par le guide de voix de l'utilisateur.

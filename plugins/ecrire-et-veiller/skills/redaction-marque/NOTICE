@@ -1,0 +1,5 @@
+redaction-marque (pack ecrire-et-veiller, Addict AI Academy)
+
+Dérivé des skills draft-content et content-creation du plugin marketing d'Anthropic (anthropics/knowledge-work-plugins), Apache License 2.0, voir LICENSE.
+
+Modifications : description traduite, section « Brand voice » réécrite autour du guide de voix de l'utilisateur, renommé redaction-marque.

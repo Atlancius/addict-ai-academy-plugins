@@ -1,0 +1,5 @@
+find-docs (pack projet-solide, Addict AI Academy)
+
+Dérivé du skill find-docs d'upstash/context7 (MIT, voir LICENSE).
+
+Modifications : version de la CLI épinglée, ordre MCP puis CLI, validation contre la version installée, repli sur la doc officielle, description traduite.

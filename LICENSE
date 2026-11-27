@@ -1,0 +1,74 @@
+Licence des packs Addict AI Academy — version 1.0 (27 novembre 2026)
+
+Copyright (c) 2026 Jeff Martini. Tous droits réservés, sauf les fichiers de
+tiers listés dans THIRD-PARTY-NOTICES.md, qui restent sous leur propre licence.
+
+Les packs Addict AI Academy (les « Packs ») désignent l'ensemble des fichiers
+de ce dépôt écrits par Jeff Martini : skills, agents, gabarits, manifestes et
+documentation.
+
+1. Propriété
+
+   Les Packs sont la propriété exclusive de Jeff Martini (l'« Auteur »). Aucun
+   droit n'est cédé. Seuls les droits d'usage décrits ci-dessous sont
+   concédés.
+
+2. Usage permis
+
+   Toute personne qui reçoit les Packs de l'Auteur ou d'un Distributeur
+   autorisé (article 3) peut, gratuitement et sans limite de durée :
+
+   a. les installer et les utiliser sur ses propres machines ;
+   b. s'en servir pour son travail et celui de ses clients, y compris dans le
+      cadre d'une activité commerciale ;
+   c. les modifier pour son propre usage.
+
+3. Distributeurs autorisés
+
+   Seuls l'Auteur et les personnes ou organismes que l'Auteur autorise par
+   écrit (les « Distributeurs autorisés ») peuvent remettre les Packs à des
+   tiers. Un Distributeur autorisé les remet gratuitement, sans les modifier,
+   avec ce fichier de licence, et dans le seul périmètre de son autorisation.
+
+   Addict AI Technology est Distributeur autorisé des Packs auprès des
+   apprenants d'Addict AI Academy.
+
+4. Interdits
+
+   Sauf accord écrit de l'Auteur, il est interdit :
+
+   a. de vendre, louer ou sous-licencier les Packs, en tout ou partie ;
+   b. de les publier ou de les redistribuer, en tout ou partie, y compris
+      modifiés, en dehors de l'article 3 ;
+   c. d'en retirer ou d'en modifier les mentions de propriété et ce fichier ;
+   d. de s'en servir pour constituer une formation ou un catalogue concurrent.
+
+   Ces interdits ne s'appliquent pas aux fichiers de tiers listés dans
+   THIRD-PARTY-NOTICES.md, que leur licence permet de copier aux conditions
+   qu'elle fixe.
+
+5. Ce que vous produisez avec les Packs
+
+   Les textes, le code et les fichiers que les Packs vous aident à produire
+   vous appartiennent, ou appartiennent à votre client. Les outils et
+   dépendances tierces que les Packs appellent (par exemple une CLI ou une
+   librairie) restent soumis à leur propre licence.
+
+6. Absence de garantie
+
+   Les Packs sont fournis « en l'état », sans garantie d'aucune sorte. Ils
+   peuvent lire et modifier des fichiers du dossier où ils sont lancés. Vous
+   restez responsable de vos sauvegardes, de vos validations et de ce que
+   vous publiez. Dans les limites permises par la loi, l'Auteur n'est
+   responsable d'aucun dommage résultant de leur utilisation.
+
+7. Fin de la licence
+
+   Tout manquement à cette licence met fin automatiquement aux droits
+   concédés. Ce qui a déjà été produit reste soumis à l'article 5.
+
+8. Droit applicable
+
+   Cette licence est régie par le droit français.
+
+Contact : via le dépôt GitHub des Packs.

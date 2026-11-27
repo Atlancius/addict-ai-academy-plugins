@@ -1,0 +1,29 @@
+{
+  "name": "addict-ai-academy",
+  "owner": {
+    "name": "Jeff Martini"
+  },
+  "description": "Packs de skills des formations d'Addict AI Academy.",
+  "plugins": [
+    {
+      "name": "coffre-ia",
+      "source": "./plugins/coffre-ia",
+      "description": "Ton coffre de notes et tes tâches, rangés avec l'IA."
+    },
+    {
+      "name": "projet-solide",
+      "source": "./plugins/projet-solide",
+      "description": "Préparer un projet, vérifier avant de dire fini, tester d'abord."
+    },
+    {
+      "name": "ecrire-et-veiller",
+      "source": "./plugins/ecrire-et-veiller",
+      "description": "Écrire, réfléchir, veiller et designer avec Claude."
+    },
+    {
+      "name": "assistants-ia",
+      "source": "./plugins/assistants-ia",
+      "description": "Préparer ses sources, planifier une étude, faire la synthèse."
+    }
+  ]
+}

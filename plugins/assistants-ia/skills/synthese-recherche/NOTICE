@@ -1,0 +1,5 @@
+synthese-recherche (pack assistants-ia, Addict AI Academy)
+
+Dérivé des skills product-management (synthèse) et research-synthesis (design) des plugins Cowork d'Anthropic (anthropics/knowledge-work-plugins), Apache License 2.0, voir LICENSE.
+
+Modifications : réécrit et raccourci, modèle de sortie avec fréquence et tableau constats-pistes, description traduite, renommé synthese-recherche.

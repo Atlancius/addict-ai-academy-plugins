@@ -1,0 +1,5 @@
+essai-jetable (pack projet-solide, Addict AI Academy)
+
+Dérivé du skill spike de NousResearch/hermes-agent (MIT, voir LICENSE), lui-même adapté de /gsd-spike de gsd-build/get-shit-done (MIT, Lex Christopherson).
+
+Modifications : traduit en français, sections GSD et outils Hermes retirés, parité Claude Code et Codex, renommé essai-jetable.

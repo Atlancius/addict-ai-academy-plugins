@@ -1,0 +1,7 @@
+interface:
+  display_name: "Tâches"
+  short_description: "TASKS.md et tableau de bord local"
+  default_prompt: "Utilise $taches pour tenir ma liste dans TASKS.md."
+
+policy:
+  allow_implicit_invocation: true
